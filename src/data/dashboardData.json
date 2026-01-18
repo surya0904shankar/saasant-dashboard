@@ -1,0 +1,213 @@
+{
+    "metrics": {
+        "revenue": {
+            "title": "Total Revenue",
+            "value": "$124,592",
+            "change": "+14.2%"
+        },
+        "users": {
+            "title": "Active Users",
+            "value": "8,432",
+            "change": "+5.7%"
+        },
+        "conversions": {
+            "title": "Conversion Rate",
+            "value": "24.8%",
+            "change": "-1.2%"
+        },
+        "profits": {
+            "title": "Net Profits",
+            "value": "$42,150",
+            "change": "+8.4%"
+        },
+        "sessions": {
+            "title": "Total Sessions",
+            "value": "24,890",
+            "change": "+12.1%"
+        },
+        "avg_order_value": {
+            "title": "Avg Order Value",
+            "value": "$88.40",
+            "change": "+2.3%"
+        },
+        "revenue_per_user": {
+            "title": "Rev per User",
+            "value": "$14.78",
+            "change": "+3.6%"
+        },
+        "repeat_purchase_rate": {
+            "title": "Repeat Rate",
+            "value": "41.2%",
+            "change": "+5.1%"
+        },
+        "customer_lifetime_value": {
+            "title": "Cust LTV",
+            "value": "$312",
+            "change": "+7.4%"
+        },
+        "retention": {
+            "title": "Retention Rate",
+            "value": "68.4%",
+            "change": "+3.1%"
+        },
+        "churn": {
+            "title": "Churn Rate",
+            "value": "4.6%",
+            "change": "-0.9%"
+        },
+        "new_users": {
+            "title": "New Users",
+            "value": "1,248",
+            "change": "+9.8%"
+        },
+        "returning_users": {
+            "title": "Returning Users",
+            "value": "5,934",
+            "change": "+4.2%"
+        },
+        "staff": {
+            "title": "Staff Count",
+            "value": "128",
+            "change": "+2"
+        }
+    },
+    "charts": {
+        "revenue_growth": {
+            "title": "Revenue Growth",
+            "data": [
+                {
+                    "label": "Jan",
+                    "value": 4000
+                },
+                {
+                    "label": "Feb",
+                    "value": 3000
+                },
+                {
+                    "label": "Mar",
+                    "value": 2000
+                },
+                {
+                    "label": "Apr",
+                    "value": 2780
+                },
+                {
+                    "label": "May",
+                    "value": 1890
+                },
+                {
+                    "label": "Jun",
+                    "value": 2390
+                },
+                {
+                    "label": "Jul",
+                    "value": 3490
+                }
+            ]
+        },
+        "monthly_profits": {
+            "title": "Monthly Profits",
+            "data": [
+                {
+                    "label": "Jan",
+                    "value": 1200
+                },
+                {
+                    "label": "Feb",
+                    "value": 2100
+                },
+                {
+                    "label": "Mar",
+                    "value": 1800
+                },
+                {
+                    "label": "Apr",
+                    "value": 2400
+                },
+                {
+                    "label": "May",
+                    "value": 2800
+                },
+                {
+                    "label": "Jun",
+                    "value": 3200
+                },
+                {
+                    "label": "Jul",
+                    "value": 3100
+                }
+            ]
+        },
+        "user_distribution": {
+            "title": "User Channels",
+            "data": [
+                {
+                    "id": 0,
+                    "value": 45,
+                    "label": "Direct"
+                },
+                {
+                    "id": 1,
+                    "value": 25,
+                    "label": "Organic"
+                },
+                {
+                    "id": 2,
+                    "value": 30,
+                    "label": "Social"
+                },
+                {
+                    "id": 3,
+                    "value": 15,
+                    "label": "Referral"
+                }
+            ]
+        },
+        "regional_users": {
+            "title": "Regional Distribution",
+            "data": [
+                {
+                    "id": 0,
+                    "value": 55,
+                    "label": "North America"
+                },
+                {
+                    "id": 1,
+                    "value": 35,
+                    "label": "Europe"
+                },
+                {
+                    "id": 2,
+                    "value": 25,
+                    "label": "Asia"
+                },
+                {
+                    "id": 3,
+                    "value": 10,
+                    "label": "LatAm"
+                }
+            ]
+        },
+        "quarterly_sales": {
+            "title": "Quarterly Sales",
+            "data": [
+                {
+                    "label": "Q1",
+                    "value": 15000
+                },
+                {
+                    "label": "Q2",
+                    "value": 18200
+                },
+                {
+                    "label": "Q3",
+                    "value": 12500
+                },
+                {
+                    "label": "Q4",
+                    "value": 22100
+                }
+            ]
+        }
+    }
+}
